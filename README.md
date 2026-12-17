@@ -3,6 +3,10 @@
 # **AI SOC with Wazuh + DeepSeek API**
 
 
+---
+<img width="1056" height="717" alt="image" src="https://github.com/user-attachments/assets/73b164cd-c4c3-4760-bcf9-88c26a157637" />
+
+---
 
 Beginner-friendly deployment guide
 
